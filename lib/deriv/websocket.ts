@@ -1,3 +1,4 @@
+/* eslint-disable @typescript-eslint/no-explicit-any */
 export class DerivWebSocket {
   private ws: WebSocket | null = null;
   private messageQueue: any[] = [];
