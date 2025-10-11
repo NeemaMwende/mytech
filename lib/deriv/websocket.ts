@@ -24,9 +24,14 @@ export class DerivWebSocket {
           this.handleMessage(data);
         };
 
-        this.ws.onerror = (error) => {
-          console.error("❌ WebSocket error:", error);
-          reject(error);
+        this.ws.onerror = (event) => {
+          console.error("❌ WebSocket error event:", event);
+          if (event instanceof Event) {
+            console.error(
+              "Possible causes: invalid app_id, network issue, or SSL blocked"
+            );
+          }
+          reject(new Error("WebSocket connection failed"));
         };
 
         this.ws.onclose = () => {

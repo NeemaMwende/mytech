@@ -17,7 +17,7 @@ import {
 } from "lucide-react";
 
 const navItems = [
-  { href: "/dashboard", label: "Overview", icon: Activity },
+  { href: "/", label: "Overview", icon: Activity },
   { href: "/dashboard/trade", label: "Trade", icon: TrendingUp },
   { href: "/dashboard/portfolio", label: "Portfolio", icon: DollarSign },
   { href: "/dashboard/bots", label: "Bots", icon: Bot },
