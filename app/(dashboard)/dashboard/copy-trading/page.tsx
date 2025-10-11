@@ -1,11 +1,11 @@
-"use client"
+"use client";
 
 import { useState } from "react";
 import { Bot, Play, Pause, Trash2, Plus, TrendingUp } from "lucide-react";
 
 export default function BotsPage() {
   const [bots, setBots] = useState([
-    {ssss
+    {
       id: 1,
       name: "RSI Scalper",
       status: "running",

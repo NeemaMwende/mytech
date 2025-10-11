@@ -17,6 +17,7 @@ export default function DashboardPage() {
   const { ws, connected } = useDerivWebSocket();
   const { price: eurUsdPrice } = useMarketData("frxEURUSD", ws);
   const [balance, setBalance] = useState<number | null>(null);
+  // eslint-disable-next-line @typescript-eslint/no-explicit-any
   const [positions, setPositions] = useState<any[]>([]);
 
   useEffect(() => {
