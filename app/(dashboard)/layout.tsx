@@ -1,8 +1,4 @@
-// ============================================
-// STEP 8: app/(dashboard)/layout.tsx
-// ============================================
-
-("use client");
+"use client";
 
 import { Sidebar } from "@/components/layout/Sidebar";
 import { useDerivWebSocket } from "@/lib/hooks/useDerivWS";
