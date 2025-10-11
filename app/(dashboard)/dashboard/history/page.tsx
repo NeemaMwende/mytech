@@ -5,10 +5,8 @@ import { useState, useEffect } from "react";
 import { useDerivWebSocket } from "@/lib/hooks/useDerivWS";
 import {
   Search,
-  Filter,
   Download,
   TrendingUp,
-  TrendingDown,
   Activity,
   DollarSign,
   RefreshCw,
@@ -102,9 +100,9 @@ export default function HistoryPage() {
     (t) => t.amount > 0 || t.profit > 0
   ).length;
 
-  const losingTrades = filteredTrades.filter(
-    (t) => t.amount < 0 || t.profit < 0
-  ).length;
+  // const losingTrades = filteredTrades.filter(
+  //   (t) => t.amount < 0 || t.profit < 0
+  // ).length;
 
   const winRate =
     filteredTrades.length > 0

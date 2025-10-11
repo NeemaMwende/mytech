@@ -1,11 +1,11 @@
 /* eslint-disable @typescript-eslint/no-explicit-any */
 "use client";
 
-import { useState, useEffect } from "react";
+import { useState } from "react";
 import { useDerivWebSocket } from "@/lib/hooks/useDerivWS";
 import { useMarketData } from "@/lib/hooks/useMarketData";
 import { TradingViewWidget } from "@/components/charts/TradingViewWidget";
-import { TrendingUp, TrendingDown, DollarSign } from "lucide-react";
+import { TrendingUp, TrendingDown } from "lucide-react";
 
 export default function TradePage() {
   const { ws, connected } = useDerivWebSocket();
@@ -248,7 +248,7 @@ export default function TradePage() {
               <span className="text-sm font-medium">$10,000.00</span>
             </div>
             <div className="flex justify-between">
-              <span className="text-sm text-gray-400">Today's P&L:</span>
+              <span className="text-sm text-gray-400">Today P&L:</span>
               <span className="text-sm font-medium text-green-500">
                 +$234.50
               </span>

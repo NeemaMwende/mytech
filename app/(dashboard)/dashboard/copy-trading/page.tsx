@@ -3,14 +3,7 @@
 
 import { useState, useEffect } from "react";
 import { useDerivWebSocket } from "@/lib/hooks/useDerivWS";
-import {
-  Users,
-  TrendingUp,
-  Star,
-  Copy,
-  DollarSign,
-  RefreshCw,
-} from "lucide-react";
+import { Users, TrendingUp, Star, Copy, RefreshCw } from "lucide-react";
 
 interface Trader {
   id: string;

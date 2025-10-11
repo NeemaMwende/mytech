@@ -3,7 +3,7 @@
 
 import { useEffect, useState } from "react";
 import { useDerivWebSocket } from "@/lib/hooks/useDerivWS";
-import { TrendingUp, TrendingDown, X, DollarSign } from "lucide-react";
+import { TrendingUp, TrendingDown, DollarSign } from "lucide-react";
 
 export default function PortfolioPage() {
   const { ws, connected } = useDerivWebSocket();

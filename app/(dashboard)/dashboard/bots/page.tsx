@@ -4,7 +4,7 @@ import { useState } from "react";
 import { Bot, Play, Pause, Trash2, Plus, TrendingUp } from "lucide-react";
 
 export default function BotsPage() {
-  const [bots, setBots] = useState([
+  const [bots] = useState([
     {
       id: 1,
       name: "RSI Scalper",
