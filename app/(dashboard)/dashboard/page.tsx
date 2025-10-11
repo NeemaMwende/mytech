@@ -12,6 +12,7 @@ import {
 } from "lucide-react";
 import { TradingViewWidget } from "@/components/charts/TradingViewWidget";
 import { useEffect, useState } from "react";
+import Link from "next/link";
 
 export default function DashboardPage() {
   const { ws, connected } = useDerivWebSocket();
@@ -186,26 +187,45 @@ export default function DashboardPage() {
           )}
         </div>
 
-        {/* Quick Actions */}
         <div className="bg-gray-900 border border-gray-800 rounded-xl p-6">
-          <h3 className="text-lg font-bold mb-4">Quick Actions</h3>
+          <h3 className="text-lg font-bold mb-4 text-white">Quick Actions</h3>
+
           <div className="grid grid-cols-2 gap-3">
-            <button className="p-4 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors">
+            {/* New Trade */}
+            <Link
+              href="/dashboard/trade"
+              className="p-4 bg-blue-600 hover:bg-blue-700 rounded-lg transition-colors text-center"
+            >
               <TrendingUp className="mx-auto mb-2" size={24} />
               <p className="text-sm font-medium">New Trade</p>
-            </button>
-            <button className="p-4 bg-purple-600 hover:bg-purple-700 rounded-lg transition-colors">
+            </Link>
+
+            {/* Create Bot */}
+            <Link
+              href="/dashboard/bots"
+              className="p-4 bg-purple-600 hover:bg-purple-700 rounded-lg transition-colors text-center"
+            >
               <Bot className="mx-auto mb-2" size={24} />
               <p className="text-sm font-medium">Create Bot</p>
-            </button>
-            <button className="p-4 bg-green-600 hover:bg-green-700 rounded-lg transition-colors">
+            </Link>
+
+            {/* Copy Trader */}
+            <Link
+              href="/dashboard/copy-trader"
+              className="p-4 bg-green-600 hover:bg-green-700 rounded-lg transition-colors text-center"
+            >
               <Users className="mx-auto mb-2" size={24} />
               <p className="text-sm font-medium">Copy Trader</p>
-            </button>
-            <button className="p-4 bg-orange-600 hover:bg-orange-700 rounded-lg transition-colors">
+            </Link>
+
+            {/* View Analytics */}
+            <Link
+              href="/dashboard/analytics"
+              className="p-4 bg-orange-600 hover:bg-orange-700 rounded-lg transition-colors text-center"
+            >
               <Activity className="mx-auto mb-2" size={24} />
               <p className="text-sm font-medium">View Analytics</p>
-            </button>
+            </Link>
           </div>
         </div>
       </div>
